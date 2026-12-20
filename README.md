@@ -1,10 +1,10 @@
 # KUSTOM-SamsungA7
-
 > Guide et scripts pour personnaliser, alléger et sécuriser un Samsung Galaxy A7, du niveau débutant à expert.
 
 ![Banner](assets/banner.png)
 
 ## Contenu
+[![Lint](https://github.com/teremuhamblin/KUSTOM-SamsungA7/actions/workflows/lint.yml/badge.svg)](https://github.com/teremuhamblin/KUSTOM-SamsungA7/actions/workflows/lint.yml)
 - `docs/` : guides par niveau (base → expert + sécurité)
 - `scripts/` : `debloat.sh`, `optimize.sh`, `backup.sh` (via ADB)
 - `.github/` : templates et règles de contribution
