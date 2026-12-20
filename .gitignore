@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+# Sauvegardes locales
+backups/
+*.ab
+*.bak
+*.log
+# Fichiers sensibles
+.env
+*.key
+*.pem
