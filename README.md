@@ -27,8 +27,6 @@ chmod +x scripts/*.sh
 ## Avertissement
 Utilisation à vos risques. Sauvegardez toujours avant toute modification. Voir [docs/05-securite.md](docs/05-securite.md).
 
----
-
 ## 🙏 Remerciements
 
 Merci à toutes les personnes et à tous les outils qui font vivre **KUSTOM-SamsungA7**.
@@ -51,8 +49,8 @@ Voir la [liste des contributeurs](../../graphs/contributors) et le guide [CONTRI
 ### 💬 Communauté
 Merci aux testeurs et aux utilisateurs qui remontent leurs retours via les [issues](../../issues).
 
----
-<sub>Un oubli ? Ouvre une issue ou une PR, ton nom ou ton outil sera ajouté avec plaisir.</sub>
+### <sub>Un oubli ?
+- **Ouvre une issue ou une PR, ton nom ou ton outil sera ajouté avec plaisir**.</sub>
 
 ## Licence
 MIT, voir [LICENSE](LICENSE).
